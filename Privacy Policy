@@ -1,0 +1,42 @@
+# Privacy Policy for GodClick
+
+**Last Updated:** [Date, e.g., January 1, 2024]
+
+Thank you for choosing **GodClick**. Your privacy and data security are extremely important to us. This Privacy Policy outlines the types of information stored by the GodClick desktop application and how that information is handled.
+
+## 1. Information Collection and Use
+
+GodClick is designed as a local desktop utility. **We do not collect, transmit, store, or share any personally identifiable information (PII)** such as your name, email address, location, or IP address.
+
+The application runs entirely offline on your device and does not connect to remote servers.
+
+## 2. Local Data Storage
+
+To function correctly and improve user experience, GodClick stores certain non-personal data locally on your device. This includes:
+
+* **User Preferences:** Settings such as theme selection (Dark/Light mode), click intervals, and hotkey configurations.
+* **Macro Profiles:** Data related to recorded mouse actions and saved game presets.
+
+This data is stored in local configuration files (e.g., `user_profiles.json`) located in the same directory as the application executable on your computer.
+
+## 3. Data Sharing and Disclosure
+
+Since GodClick does not collect personal data and operates locally, **no user data is ever shared with, sold to, or accessible by third parties or the developers.** Your settings and profiles remain exclusively on your hardware.
+
+## 4. Data Security
+
+Because data is stored locally on your device, its security depends on the security of your computer. We recommend keeping your operating system updated and using standard security practices to protect your local files.
+
+## 5. Your Rights
+
+You have full control over your local data. You can delete your saved profiles and settings at any time by clearing them within the application or by manually deleting the configuration file (`user_profiles.json`) from the application's folder.
+
+## 6. Changes to This Policy
+
+We may update our Privacy Policy occasionally. We advise you to review this page periodically for any changes. Changes are effective immediately after they are posted on this page.
+
+## 7. Contact Us
+
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+
+hamed.yosefi@gmail.com
